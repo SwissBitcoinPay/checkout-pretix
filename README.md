@@ -46,9 +46,9 @@ the checkout so), and its copy buttons work there too.
 
 ## Requirements
 
-- pretix **2026.7** or later, on Python **3.11** to **3.14**: the feature releases pretix
-  publishes security fixes for. The plugin's tests run against pretix 2026.7.4, 2026.8.2 and
-  2026.9.1, and its end-to-end test against their Docker images.
+- pretix **2026.8** or later, on Python **3.11** to **3.14**: the feature releases pretix
+  publishes security fixes for. The plugin's tests run against pretix 2026.8.6, 2026.9.5 and
+  2026.10.2, and its end-to-end test against their Docker images.
 - pretix's periodic tasks (`runperiodic`, from cron) running, and preferably its task workers
   (Celery), as in any production installation of pretix (see
   [Background checks](#background-checks)).
@@ -397,7 +397,7 @@ The tools, pretix and the SDK come from `uv.lock`, with [uv](https://docs.astral
 (`.github/ci-requirements.txt`):
 
 ```shell
-uv sync --locked --group test --group pretix-2026-9   # or pretix-2026-7, pretix-2026-8
+uv sync --locked --group test --group pretix-2026-10   # or pretix-2026-8, pretix-2026-9
 uv run --locked --no-sync python scripts/translations.py compile
 uv run --locked --no-sync python -m pytest tests -m "not postgresql"   # SQLite
 ```
@@ -418,7 +418,7 @@ uv run --locked --no-sync python -m pytest tests -m "not postgresql"   # SQLite
   `uv run --locked --no-sync`.
 - **The end-to-end test**, with Docker: `e2e/run.sh [--celery] [image]` builds the wheels,
   installs the plugin with pip into pretix's own image (`pretix/standalone`, pinned by its digest:
-  2026.9.1's by default), runs it on PostgreSQL, enables the plugin and enters a key in pretix's
+  2026.10.2's by default), runs it on PostgreSQL, enables the plugin and enters a key in pretix's
   backend, places orders in the shop, checks the payment page, and pays: the payment is checked by
   the page's link for browsers without JavaScript; with `--celery` (pretix's Celery workers, and
   Redis), also by the page's status endpoint through the workers, and by the invoice's background
