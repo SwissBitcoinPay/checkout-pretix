@@ -2,28 +2,28 @@ version = 1
 revision = 5
 requires-python = ">=3.11"
 resolution-markers = [
-    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.15' and extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.14.*' and extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.13.*' and extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version < '3.11.5' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version < '3.11.5' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version < '3.11.5' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version < '3.11.5' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.15' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.14.*' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.13.*' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
 ]
 conflicts = [[
-    { package = "pretix-sattleme", group = "pretix-2026-7" },
+    { package = "pretix-sattleme", group = "pretix-2026-10" },
     { package = "pretix-sattleme", group = "pretix-2026-8" },
     { package = "pretix-sattleme", group = "pretix-2026-9" },
 ]]
@@ -235,9 +235,32 @@ wheels = [
 name = "arabic-reshaper"
 version = "3.0.1"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 sdist = { url = "https://files.pythonhosted.org/packages/f2/6c/6be41c689bd2f6e9274c77bf45be820e41ff1ecb9ab0a1d23964b6d04606/arabic_reshaper-3.0.1.tar.gz", hash = "sha256:a0d9b2a9fa29b5f2c1d705f407adf6ca4242405b9cac0e5cc09e6c4f3f8fb68c", size = 42829, upload-time = "2026-04-28T13:53:17.447Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/6e/7d/77752d819ede528c664ecf4de974b17b049e054a14537b74b53c8568014f/arabic_reshaper-3.0.1-py3-none-any.whl", hash = "sha256:41c5adc2420f85758eada7e880251c4b6a2adbd83377bd27e5d4eba71f648bc7", size = 20699, upload-time = "2026-04-28T13:53:15.894Z" },
+]
+
+[[package]]
+name = "arabic-reshaper"
+version = "3.1.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/b6/e6/2c143bb2f25322d051da9ab6cf6f4ab79d9476ce668caca8741d81b1a47e/arabic_reshaper-3.1.0.tar.gz", hash = "sha256:87f9a3634ca64f67a18d04593eadb3a148794233ba408fbb625649feedcdd0e0", size = 43849, upload-time = "2026-11-02T12:04:19.905Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/37/6e/c3db2ab709ab6d249e15630eebd59b71a64548c6989440e53dab9d64fa71/arabic_reshaper-3.1.0-py3-none-any.whl", hash = "sha256:ab71c16c18550443e07e7d3e99f30cf076fb84acc081118a3d6001c09d5b5fff", size = 20764, upload-time = "2026-11-02T12:04:18.711Z" },
 ]
 
 [[package]]
@@ -404,8 +427,8 @@ name = "beautifulsoup4"
 version = "4.15.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "soupsieve", version = "2.10", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-7') or (python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
-    { name = "soupsieve", version = "4.1.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-7') or (python_full_version >= '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (python_full_version >= '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "soupsieve", version = "2.10", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-10') or (python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "soupsieve", version = "4.1.1", source = { registry = "https://pypi.org/simple" }, marker = "(python_full_version >= '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-10') or (python_full_version >= '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (python_full_version >= '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/43/65/318323f98dbee45d42dff61d8f047181bc6f2268a9068cfad035a46be5af/beautifulsoup4-4.15.0.tar.gz", hash = "sha256:288e3ca7d54b06f2ac191970bc275c1939cb46d450b255bf6718b04aa37ab4f7", size = 632571, upload-time = "2026-06-07T16:44:20.453Z" }
@@ -556,7 +579,7 @@ name = "build"
 version = "1.6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "os_name == 'nt'" },
+    { name = "colorama", marker = "os_name == 'nt' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "packaging" },
     { name = "pyproject-hooks" },
 ]
@@ -640,9 +663,11 @@ dependencies = [
     { name = "click-didyoumean" },
     { name = "click-plugins" },
     { name = "click-repl" },
-    { name = "kombu" },
-    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
-    { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "kombu", version = "5.6.2", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "kombu", version = "5.7.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "python-dateutil", version = "4.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "tzlocal" },
     { name = "vine" },
 ]
@@ -665,8 +690,9 @@ name = "cffi"
 version = "2.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", version = "3.0", source = { registry = "https://pypi.org/simple" }, marker = "(implementation_name != 'PyPy' and extra == 'group-15-pretix-sattleme-pretix-2026-7') or (implementation_name != 'PyPy' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
-    { name = "pycparser", version = "3.11", source = { registry = "https://pypi.org/simple" }, marker = "(implementation_name != 'PyPy' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "pycparser", version = "3.0", source = { registry = "https://pypi.org/simple" }, marker = "(implementation_name != 'PyPy' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "pycparser", version = "3.11", source = { registry = "https://pypi.org/simple" }, marker = "(implementation_name != 'PyPy' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "pycparser", version = "3.12", source = { registry = "https://pypi.org/simple" }, marker = "(implementation_name != 'PyPy' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
 wheels = [
@@ -989,7 +1015,7 @@ name = "cryptography"
 version = "50.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "platform_python_implementation != 'PyPy'" },
+    { name = "cffi", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz", hash = "sha256:7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5", size = 880623, upload-time = "2026-09-30T15:30:04.884Z" }
 wheels = [
@@ -1116,6 +1142,38 @@ wheels = [
 ]
 
 [[package]]
+name = "css-inline"
+version = "0.25.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ed/44/cdf1cc6cf8eb6bf36e7e2ed4fe36c1706c0e33bae0c159b6d2753e16bc5d/css_inline-0.25.0.tar.gz", hash = "sha256:a9ca86ade1dd8395a26658d751351be41036b8f1dcb2b0118ad07052380536b7", size = 121835, upload-time = "2026-11-17T21:39:00.486Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/f2/a1/0c7467fd5b2b71f56c419a3c5981f794b55e9f3817feeac97ce6dfb4a001/css_inline-0.25.0-cp310-abi3-macosx_10_12_universal2.macosx_10_12_x86_64.macosx_11_0_arm64.whl", hash = "sha256:e25129793051ac908099b2e8a72bb33e27cee4c3f5ae55f4611184e4745bdcdd", size = 3698241, upload-time = "2026-11-17T21:38:35.693Z" },
+    { url = "https://files.pythonhosted.org/packages/22/70/35363cea705a5f99c2790ef21ef0e0707336b2f6ee31ea25054a7d029fc1/css_inline-0.25.0-cp310-abi3-macosx_10_12_x86_64.whl", hash = "sha256:349dd3959229023b5b549f45934373638b2f6575ffa3f445a9c91d0bbfa297e6", size = 1906067, upload-time = "2026-11-17T21:38:37.56Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/f7/977d31071843b2ca5ea88d540dc086162492946790d09789205c85acc6fd/css_inline-0.25.0-cp310-abi3-manylinux2010_i686.manylinux_2_12_i686.whl", hash = "sha256:a6b39434c11a6863d0cc149982d1f34df2ff4bbb511ac1428b74d9b1b9c96ec4", size = 1927793, upload-time = "2026-11-17T21:38:39.066Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/c4/9b69834ea136102225c6a0d349f4447139832a578eeb67aed22acc102270/css_inline-0.25.0-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:31f3a4179f0178d95d96afbfd26e3d3dd086c5160c19fd171e1f2db3f8088dff", size = 2014173, upload-time = "2026-11-17T21:38:40.483Z" },
+    { url = "https://files.pythonhosted.org/packages/ef/f9/fe64fd4e22394d8ff505e837031aea2e83ba94093db342edc99b6d8c9ea9/css_inline-0.25.0-cp310-abi3-manylinux_2_24_aarch64.whl", hash = "sha256:c7a1082fe65b0d3e2723fc4ee7ee33b600fb58c2e0283256df97c248a75dac1c", size = 1948260, upload-time = "2026-11-17T21:38:41.904Z" },
+    { url = "https://files.pythonhosted.org/packages/dc/4a/178cc064cf055d4fa396b3696d6a09fcb496fa210651b467c4803002e3c3/css_inline-0.25.0-cp310-abi3-manylinux_2_24_armv7l.whl", hash = "sha256:307c4ae0c4384a7c4f8e0de01c9ff2e5b1b90cdaf7ce7882cda2663687960d93", size = 1816527, upload-time = "2026-11-17T21:38:43.384Z" },
+    { url = "https://files.pythonhosted.org/packages/16/09/e768f93e7b9707b0d5f664b5fdcfae9189e80a14daf3a3ee7a51582d498d/css_inline-0.25.0-cp310-abi3-musllinux_1_2_aarch64.whl", hash = "sha256:dce1aca8f6ff50db82b8a1b12544fc682c0bfbeffd85ac8d1a2db8dcf3a848d0", size = 2139136, upload-time = "2026-11-17T21:38:44.745Z" },
+    { url = "https://files.pythonhosted.org/packages/5a/bf/939af99355c23a4a7efa52d01c3a9817a9890ed7f6037442542528d19c98/css_inline-0.25.0-cp310-abi3-musllinux_1_2_armv7l.whl", hash = "sha256:2349d3c058b7285a3b1e7938a82bf7eb79af256252ca5b9f513b9bb0404fc2b2", size = 2046031, upload-time = "2026-11-17T21:38:46.188Z" },
+    { url = "https://files.pythonhosted.org/packages/a2/51/b54b44a7f494a9061eca59d4b3f76b8503ce8323c0c52c788184f5ac5ebb/css_inline-0.25.0-cp310-abi3-musllinux_1_2_x86_64.whl", hash = "sha256:6c4b9c18aa61c48d5701a65b523944819cedeb37bffd3816914567eafe66398f", size = 2250145, upload-time = "2026-11-17T21:38:47.601Z" },
+    { url = "https://files.pythonhosted.org/packages/39/16/b1c5fa3ab1b11949b1878dd8a4a7135af5ea91b117a2ad8315f7090e3e2c/css_inline-0.25.0-cp310-abi3-pyemscripten_2025_0_wasm32.whl", hash = "sha256:2d1c1c0538874810b5d8d2afafd2a60fe5cd35d979232fa414a1c99ff7be9068", size = 583307, upload-time = "2026-11-17T21:38:48.806Z" },
+    { url = "https://files.pythonhosted.org/packages/d6/87/9b1453afdef482de8c715c1bbfc30061ddd4250e0a05735906a9b100d646/css_inline-0.25.0-cp310-abi3-pyemscripten_2026_0_wasm32.whl", hash = "sha256:4820a07b07196e4d4ae7e81e25f17c99a4ea8de0855eab4400d1c078958f0245", size = 579644, upload-time = "2026-11-17T21:38:50.11Z" },
+    { url = "https://files.pythonhosted.org/packages/10/24/4b2a05463ebea66b27e85a32db53a12b503db23a171c2b4a12de2398e90e/css_inline-0.25.0-cp310-abi3-win32.whl", hash = "sha256:8bc20aa942b69c6dc99029506638b603d0eaaea639580977a640f7f7ffde07eb", size = 1667916, upload-time = "2026-11-17T21:38:51.376Z" },
+    { url = "https://files.pythonhosted.org/packages/a1/e8/36cb98455ea015cbb319d051f68e212d72a7f75202594f115c2b5a202d1f/css_inline-0.25.0-cp310-abi3-win_amd64.whl", hash = "sha256:2a2798acb87a512b103f8451d2cf8083e5e00089e31bef187f64c37850a74922", size = 1978463, upload-time = "2026-11-17T21:38:53.379Z" },
+    { url = "https://files.pythonhosted.org/packages/95/65/c24c12a2d1f3d9fdc918a51b0151b12c00eaf0fdec4b16f306d495bd24c8/css_inline-0.25.0-cp310-abi3-win_arm64.whl", hash = "sha256:4166f279fcd8ef2da591afa7bef510f5deedf141f658802453e04fa7402d3ce0", size = 1902696, upload-time = "2026-11-17T21:38:55.09Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/5e/64f79033a30a7a1cecb0e29648e582838cf0ad4a953d1a385d2dcf0a6274/css_inline-0.25.0-pp311-pypy311_pp73-macosx_10_12_x86_64.whl", hash = "sha256:11d8064f55d8053a5033a05688a1724c204da3ac7575633c121f5acc40703a0b", size = 1902040, upload-time = "2026-11-17T21:38:56.29Z" },
+    { url = "https://files.pythonhosted.org/packages/2b/92/5284fa9ff62609cde4c137f43853cc9ad78a9c377680927f6f80c44f5d63/css_inline-0.25.0-pp311-pypy311_pp73-manylinux_2_24_aarch64.whl", hash = "sha256:64193e8fe126604659a0fb949eb812848045f933c3290ebf57e4e6731e2885ac", size = 1945087, upload-time = "2026-11-17T21:38:57.589Z" },
+    { url = "https://files.pythonhosted.org/packages/35/7a/9968358ae9e4bde92a00820c787a923812cc0884aa0ab27c563892d66771/css_inline-0.25.0-pp311-pypy311_pp73-manylinux_2_24_x86_64.whl", hash = "sha256:7ae213322af4dfe99fffd29d5665b25b1032b570cede2dc5484adb966e781554", size = 2013211, upload-time = "2026-11-17T21:38:59.103Z" },
+]
+
+[[package]]
 name = "defusedcsv"
 version = "3.0.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1153,25 +1211,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/d1/a2/e58bec8d7941b914af52a67c35b5709eceed2caa2848f28437f1666ed668/django_appconf-1.2.0.tar.gz", hash = "sha256:15a88d60dd942d6059f467412fe4581db632ef03018a3c183fb415d6fc9e5cec", size = 16127, upload-time = "2025-11-08T15:46:27.304Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e8/e6/4c34d94dfb74bbcbc489606e61f1924933de30d22c593dd1f429f35fbd7f/django_appconf-1.2.0-py3-none-any.whl", hash = "sha256:b81bce5ef0ceb9d84df48dfb623a32235d941c78cc5e45dbb6947f154ea277f4", size = 6500, upload-time = "2025-11-08T15:46:25.957Z" },
-]
-
-[[package]]
-name = "django-bootstrap3"
-version = "26.1"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-dependencies = [
-    { name = "django" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/f7/71/289b22cc19292e9a035a5a89277ef40ac3072b3bc52b12b00dadfbd9a3ba/django_bootstrap3-26.1.tar.gz", hash = "sha256:c437ec3bf19d9ef0b7554664b4dbea27c73fbd9927f8c7aa20559c68d38e8eea", size = 41832, upload-time = "2026-01-03T11:51:25.404Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/9c/2d/c00d368d32d153b998a22b167b20db038f2f7d469d5d08f23256d8037518/django_bootstrap3-26.1-py3-none-any.whl", hash = "sha256:657201127b6c09f69d0ca60e944a32593fb6132923a9d1293bc6bfaacdb1a4ba", size = 24232, upload-time = "2026-01-03T11:51:24.335Z" },
 ]
 
 [[package]]
@@ -1216,11 +1255,18 @@ wheels = [
 name = "django-compressor"
 version = "4.6.0"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 dependencies = [
-    { name = "django" },
-    { name = "django-appconf" },
-    { name = "rcssmin" },
-    { name = "rjsmin" },
+    { name = "django", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "django-appconf", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "rcssmin", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "rjsmin", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/a2/e4/c6d87b1341d744ceafa85eeceb2adabb1c62b795b8207cbc580fb70df8f4/django_compressor-4.6.0.tar.gz", hash = "sha256:c7478feab98f3368780591f9ee28a433350f5277dd28811f7f710f5bc6dff3c0", size = 99735, upload-time = "2025-11-10T13:12:11.439Z" }
 wheels = [
@@ -1228,8 +1274,8 @@ wheels = [
 ]
 
 [[package]]
-name = "django-countries"
-version = "9.0.0"
+name = "django-compressor"
+version = "4.7.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -1239,25 +1285,20 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "asgiref" },
-    { name = "typing-extensions" },
+    { name = "django", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "django-appconf", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "rcssmin", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "rjsmin", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/6e/c1/1e8feb818164c3f23465c08cc3bc1cd7da7101506268a138a1b92ea40339/django_countries-9.0.0.tar.gz", hash = "sha256:a993416af08a8a4e6e866d56b71c7ce92351c81a2543da213cd7899917567a42", size = 614144, upload-time = "2026-06-10T00:39:28.841Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/64/d1/981849843c132f1c4537e8b0ad5b66d0947b08b51103b222b19d88a76c1b/django_compressor-4.7.0.tar.gz", hash = "sha256:c9fd24ef08c0525a9f65241d3b3154c0824d77e2de5e1d9d213b94496d0f4e03", size = 425696, upload-time = "2026-11-12T10:24:56.613Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5c/bb/5a17b339852f6486d02b4dd0033132082976c71f049ee909ccb42917be52/django_countries-9.0.0-py3-none-any.whl", hash = "sha256:21fce461733c856355c487d1f24b71338599482505004a0c2e521fd574a59fb1", size = 931759, upload-time = "2026-06-10T00:39:26.851Z" },
+    { url = "https://files.pythonhosted.org/packages/97/f9/d6073169abc12f04fa5c7fc01dfcb4fffbccb0fd3c0fe97999558501dbfb/django_compressor-4.7.0-py3-none-any.whl", hash = "sha256:efcd895467e41251b775fbfa440dd06db61c01e6c503ff93cfc10e2772c3fa2a", size = 147807, upload-time = "2026-11-12T10:24:54.928Z" },
 ]
 
 [[package]]
 name = "django-countries"
 version = "9.1.0"
 source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
 dependencies = [
     { name = "asgiref" },
     { name = "typing-extensions" },
@@ -1335,8 +1376,9 @@ name = "django-hierarkey"
 version = "2.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
-    { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "python-dateutil", version = "4.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/51/04/fc3f8056a965a548a7017a457075fb30f3deea8c44b9b7a6581dd124d5db/django_hierarkey-2.0.2.tar.gz", hash = "sha256:234250668260efda61e86c78949bef9a348cfb8be047d0c1198db7ebb6608d8e", size = 16473, upload-time = "2026-07-17T11:59:14.641Z" }
 wheels = [
@@ -1359,9 +1401,32 @@ wheels = [
 name = "django-i18nfield"
 version = "1.11.0"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 sdist = { url = "https://files.pythonhosted.org/packages/b0/42/655f7a255247c72f35158f3da51168a4a05b0eaaa1d84a0f356e9620cecb/django_i18nfield-1.11.0.tar.gz", hash = "sha256:0b5ce5fd6d01134c872587cc08ff45ba60de91e826170480769c241ff93636aa", size = 16716, upload-time = "2025-09-02T12:22:37.217Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/70/0f/2326bcebdb24a73e8b05d4f12cd7a2b13890356f7c98511cd3214045fc42/django_i18nfield-1.11.0-py3-none-any.whl", hash = "sha256:0cd84a6e8db83810cc935eae4c19c5244ac26f2ff5e781cb680ce37e2104f625", size = 15285, upload-time = "2025-09-02T12:22:36.136Z" },
+]
+
+[[package]]
+name = "django-i18nfield"
+version = "1.12.1"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ef/62/dc7058457561da4478ff2d4eaaa709b5802ee026b3f2b12c564d2691258b/django_i18nfield-1.12.1.tar.gz", hash = "sha256:21ce69da4385c8bae99b418bf00663f46de755f14b533ba96829214af0b3f3b5", size = 17271, upload-time = "2026-12-21T10:20:12.275Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/bc/dd/628bb8c7b44a9e4de05608b25640880fcfcec7c8cd94761599f97839e5e4/django_i18nfield-1.12.1-py3-none-any.whl", hash = "sha256:b3c4195919b1e966fa2466f4675a870a15705f2ad210a7cf024421094642132e", size = 15819, upload-time = "2026-12-21T10:20:11.348Z" },
 ]
 
 [[package]]
@@ -1378,7 +1443,8 @@ name = "django-libsass"
 version = "0.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "django-compressor" },
+    { name = "django-compressor", version = "4.6.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "django-compressor", version = "4.7.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "libsass" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/d2/6c/fe7c95536eed569960daf139726c8f83eaf8c4ae01d908c22d94d60f31c2/django-libsass-0.9.tar.gz", hash = "sha256:bfbbb55a8950bb40fa04dd416605f92da34ad1f303b10a41abc3232386ec27b5", size = 6754, upload-time = "2021-07-08T14:16:55.346Z" }
@@ -1388,35 +1454,8 @@ wheels = [
 
 [[package]]
 name = "django-localflavor"
-version = "5.0"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-dependencies = [
-    { name = "django" },
-    { name = "python-stdnum" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/eb/9f/4792bc2359211988f199e947f7b4cd439c6cda92de0f2d14d47d491853f7/django_localflavor-5.0.tar.gz", hash = "sha256:9ddcce5dac6a956d076f3134071c64d4c76e1c7063e8aa7730414a2a1c5ded59", size = 5000251, upload-time = "2025-05-21T08:01:16.028Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/21/10/677a837683be26517a79f3f45f3a34baca14fa31b0c3c46f8a746f93349b/django_localflavor-5.0-py3-none-any.whl", hash = "sha256:ee32749420cc4a93b18667939fe7fa0da36d71024a0d9578b40809a71489cee7", size = 2979096, upload-time = "2025-05-21T08:01:13.488Z" },
-]
-
-[[package]]
-name = "django-localflavor"
 version = "5.1"
 source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
 dependencies = [
     { name = "django" },
     { name = "python-stdnum" },
@@ -1504,6 +1543,13 @@ wheels = [
 name = "django-scopes"
 version = "2.1.0"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 dependencies = [
     { name = "django" },
 ]
@@ -1513,8 +1559,8 @@ wheels = [
 ]
 
 [[package]]
-name = "django-statici18n"
-version = "2.7.1"
+name = "django-scopes"
+version = "2.2.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -1525,24 +1571,16 @@ resolution-markers = [
 ]
 dependencies = [
     { name = "django" },
-    { name = "django-appconf" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/0b/09/4608304c76b16b7b7320b6caeb0733056ce982e3e850fe8e0ecd570ffc6c/django_statici18n-2.7.1.tar.gz", hash = "sha256:2b875b350a0e4df20836a3661152610676179d59af84dfaeba2478f74d41f955", size = 7934, upload-time = "2026-03-15T12:23:24.004Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/30/b0/f5e573e98f7943cdc49b22012a00d16f8faa83392b6b6af17dd2cddfbb6a/django_scopes-2.2.0.tar.gz", hash = "sha256:0ae1e31854624f0f6ee5fd6d4a1566cd9e33cbb323f9236a9ee26f4b0aa27d85", size = 15775, upload-time = "2026-11-12T15:36:04.09Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/9b/f6/0d4e3f5397545e5e80801bdfa03a05f47a1e86de836e096ef9cfa9822fe0/django_statici18n-2.7.1-py2.py3-none-any.whl", hash = "sha256:6e35ceca642563a449cf542f13535f986211352563af05979e1bec1b8e34db11", size = 9372, upload-time = "2026-03-15T12:23:22.828Z" },
+    { url = "https://files.pythonhosted.org/packages/87/23/d80cbc2726d8838fea6509347c7fd786a36a3a906efa6709f97abc315df6/django_scopes-2.2.0-py3-none-any.whl", hash = "sha256:9fb075b34853a1ccdfae852edbc9b5316e9c7b57cfb2e218d3be750318509661", size = 12738, upload-time = "2026-11-12T15:36:03.07Z" },
 ]
 
 [[package]]
 name = "django-statici18n"
 version = "2.8.0"
 source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
 dependencies = [
     { name = "django" },
     { name = "django-appconf" },
@@ -1564,7 +1602,7 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "django", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
+    { name = "django", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/3b/35/c96055e700fdff25da3a7b7756cfd1d4dc54f38b9bc6d6c5e19e3a0fdc20/djangorestframework-3.17.2.tar.gz", hash = "sha256:89ed713b6dc83e1539f214b7d10808ae19bb8511004beba886225da6d5c9dafa", size = 906683, upload-time = "2026-08-05T07:47:22.5Z" }
 wheels = [
@@ -1583,7 +1621,7 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "django", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "django", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/8d/b2/1cee76b188301f7d03169ca77fab2b3d3ec5d01b3469189f944af2d7f11a/djangorestframework-3.18.3.tar.gz", hash = "sha256:446a9b352e7eff630421ab3f2328bd2401b109a9470afa4a31189994911ed030", size = 923563, upload-time = "2026-10-06T21:33:51.521Z" }
 wheels = [
@@ -1594,9 +1632,32 @@ wheels = [
 name = "dnspython"
 version = "2.8.0"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 sdist = { url = "https://files.pythonhosted.org/packages/8c/8b/57666417c0f90f08bcafa776861060426765fdb422eb10212086fb811d26/dnspython-2.8.0.tar.gz", hash = "sha256:181d3c6996452cb1189c4046c61599b84a5a86e099562ffde77d26984ff26d0f", size = 368251, upload-time = "2025-09-07T18:58:00.022Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ba/5a/18ad964b0086c6e62e2e7500f7edc89e3faa45033c71c1893d34eed2b2de/dnspython-2.8.0-py3-none-any.whl", hash = "sha256:01d9bbc4a2d76bf0db7c1f729812ded6d912bd318d3b1cf81d30c0f845dbf3af", size = 331094, upload-time = "2025-09-07T18:57:58.071Z" },
+]
+
+[[package]]
+name = "dnspython"
+version = "2.9.2"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/76/49/900383b471c645a3c397f47b3211d1fcecb3a540c98f683494cdf86b33de/dnspython-2.9.2.tar.gz", hash = "sha256:8d4d39a513e649d634004ce4d39ade2352efcea472a0247535a5c2d18a9d7ba9", size = 455484, upload-time = "2026-11-03T23:56:53.601Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1e/0c/5346358b3a20275d256978c35203ddc2c8617f78c1b23795b79ba22ced6d/dnspython-2.9.2-py3-none-any.whl", hash = "sha256:af15f7d385a6ae2fb35a796fde2138004c8c42c7389090e2addc83e3b3340fd8", size = 360455, upload-time = "2026-11-03T23:56:52.088Z" },
 ]
 
 [[package]]
@@ -1605,8 +1666,8 @@ version = "1.7.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
-    { name = "djangorestframework", version = "3.17.2", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
-    { name = "djangorestframework", version = "3.18.3", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "djangorestframework", version = "3.17.2", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "djangorestframework", version = "3.18.3", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
     { name = "ujson" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/48/51/c43ec446549342b98e446b4d4c1ff37a43a89bf9a59cee42a2ac0f6dec19/drf_ujson2-1.7.2.tar.gz", hash = "sha256:ae550e861280e7166232ccbfcb4e950059d88f7123abb02019bed48f8e2dbdbb", size = 4671, upload-time = "2022-11-22T12:29:47.148Z" }
@@ -1909,15 +1970,43 @@ wheels = [
 name = "kombu"
 version = "5.6.2"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 dependencies = [
-    { name = "amqp" },
-    { name = "packaging" },
-    { name = "tzdata" },
-    { name = "vine" },
+    { name = "amqp", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "packaging", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "tzdata", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
+    { name = "vine", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or extra == 'group-15-pretix-sattleme-pretix-2026-9'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/b6/a5/607e533ed6c83ae1a696969b8e1c137dfebd5759a2e9682e26ff1b97740b/kombu-5.6.2.tar.gz", hash = "sha256:8060497058066c6f5aed7c26d7cd0d3b574990b09de842a8c5aaed0b92cc5a55", size = 472594, upload-time = "2025-12-29T20:30:07.779Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/fb/0f/834427d8c03ff1d7e867d3db3d176470c64871753252b21b4f4897d1fa45/kombu-5.6.2-py3-none-any.whl", hash = "sha256:efcfc559da324d41d61ca311b0c64965ea35b4c55cc04ee36e55386145dace93", size = 214219, upload-time = "2025-12-29T20:30:05.74Z" },
+]
+
+[[package]]
+name = "kombu"
+version = "5.7.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+dependencies = [
+    { name = "amqp", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "tzdata", marker = "(sys_platform == 'win32' and extra == 'group-15-pretix-sattleme-pretix-2026-10') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "vine", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/57/31/3e632ebce43c684dcc6eead4660b33307e6153be87e33c14e1ed9875deff/kombu-5.7.0.tar.gz", hash = "sha256:31e62fdfd2381caa3422f8e02b84a491d9a2180ddda74507b57f4cb1e1c2c2c9", size = 627051, upload-time = "2026-11-03T05:58:33.446Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/84/20/f73d8e0bff9708b0f2337220be1b5d7ebd738bc3a89b63cf44d257157014/kombu-5.7.0-py3-none-any.whl", hash = "sha256:dede73bff4c89175be382c4203d2f167cf7017c384396ec75c36a1b5678f1587", size = 266635, upload-time = "2026-11-03T05:58:31.475Z" },
 ]
 
 [[package]]
@@ -2179,22 +2268,6 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/68/f3/bf56fee0403ebd995be8e78ec9aca566016487d1b3cbf755ebea8ccffbdb/lxml-6.1.3-pp311-pypy311_pp73-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl", hash = "sha256:415e3a115c0d510e329020012834d1c0aa1c581ee53a218603e38abbc1dea70a", size = 4257402, upload-time = "2026-09-02T14:46:43.134Z" },
     { url = "https://files.pythonhosted.org/packages/1c/1d/6da9cc086a20d9dd6bcbf7c5d9575f0331cca9a05e67dab02d15e828170b/lxml-6.1.3-pp311-pypy311_pp73-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl", hash = "sha256:20428910dae17a1a93152a3ff2c0441d2f4932992c0797d65651dd0561f1792f", size = 4410889, upload-time = "2026-09-02T14:46:46.975Z" },
     { url = "https://files.pythonhosted.org/packages/03/5c/91fe48856f9f8089be3096fa4dbe4b3fb5526f3bf3e852ea9497f399cb9f/lxml-6.1.3-pp311-pypy311_pp73-win_amd64.whl", hash = "sha256:bc8dd3d9c93e70c3df974a201ac2958b6d77b465d813c51d1f15fa8e645763ae", size = 3511258, upload-time = "2026-09-02T14:46:49.046Z" },
-]
-
-[[package]]
-name = "markdown"
-version = "3.10.2"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-sdist = { url = "https://files.pythonhosted.org/packages/2b/f4/69fa6ed85ae003c2378ffa8f6d2e3234662abd02c10d216c0ba96081a238/markdown-3.10.2.tar.gz", hash = "sha256:994d51325d25ad8aa7ce4ebaec003febcce822c3f8c911e3b17c52f7f589f950", size = 368805, upload-time = "2026-02-09T14:57:26.942Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/1f/77fa3081e4f66ca3576c896ae5d31c3002ac6607f9747d2e3aa49227e464/markdown-3.10.2-py3-none-any.whl", hash = "sha256:e91464b71ae3ee7afd3017d9f358ef0baf158fd9a298db92f1d4761133824c36", size = 108180, upload-time = "2026-02-09T14:57:25.787Z" },
 ]
 
 [[package]]
@@ -2506,7 +2579,7 @@ version = "2.4.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ast-serialize" },
-    { name = "librt", marker = "platform_python_implementation != 'PyPy'" },
+    { name = "librt", marker = "platform_python_implementation != 'PyPy' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "mypy-extensions" },
     { name = "pathspec" },
     { name = "typing-extensions" },
@@ -2878,7 +2951,7 @@ wheels = [
 
 [[package]]
 name = "pretix"
-version = "2026.7.4"
+version = "2026.8.6"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -2888,7 +2961,7 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "arabic-reshaper" },
+    { name = "arabic-reshaper", version = "3.0.1", source = { registry = "https://pypi.org/simple" } },
     { name = "babel" },
     { name = "beautifulsoup4" },
     { name = "bleach" },
@@ -2897,127 +2970,34 @@ dependencies = [
     { name = "cryptography" },
     { name = "css-inline", version = "0.21.3", source = { registry = "https://pypi.org/simple" } },
     { name = "defusedcsv" },
-    { name = "django", extra = ["argon2"], marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
-    { name = "django-bootstrap3", version = "26.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "django-compressor" },
-    { name = "django-countries", version = "9.0.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "django-filter", version = "26.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "django-formset-js-improved" },
-    { name = "django-formtools" },
-    { name = "django-hierarkey" },
-    { name = "django-hijack" },
-    { name = "django-i18nfield" },
-    { name = "django-libsass" },
-    { name = "django-localflavor", version = "5.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "django-markup" },
-    { name = "django-oauth-toolkit" },
-    { name = "django-otp" },
-    { name = "django-phonenumber-field" },
-    { name = "django-querytagger" },
-    { name = "django-redis" },
-    { name = "django-scopes" },
-    { name = "django-statici18n", version = "2.7.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "djangorestframework", version = "3.17.2", source = { registry = "https://pypi.org/simple" } },
-    { name = "dnspython" },
-    { name = "drf-ujson2" },
-    { name = "geoip2" },
-    { name = "importlib-metadata" },
-    { name = "isoweek" },
-    { name = "jsonschema" },
-    { name = "kombu" },
-    { name = "libsass" },
-    { name = "lxml" },
-    { name = "markdown", version = "3.10.2", source = { registry = "https://pypi.org/simple" } },
-    { name = "mt-940" },
-    { name = "oauthlib" },
-    { name = "openpyxl" },
-    { name = "packaging" },
-    { name = "paypal-checkout-serversdk" },
-    { name = "paypalrestsdk" },
-    { name = "phonenumberslite" },
-    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "pretix-plugin-build" },
-    { name = "protobuf", version = "7.35.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "psycopg2-binary" },
-    { name = "pycountry" },
-    { name = "pycparser", version = "3.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "pycryptodome", version = "3.23.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "pyjwt", version = "2.13.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "pypdf", version = "6.5.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "python-bidi" },
-    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" } },
-    { name = "pytz" },
-    { name = "pytz-deprecation-shim" },
-    { name = "pyuca" },
-    { name = "qrcode" },
-    { name = "redis" },
-    { name = "reportlab" },
-    { name = "requests" },
-    { name = "sentry-sdk", version = "2.66.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "sepaxml" },
-    { name = "stripe" },
-    { name = "text-unidecode" },
-    { name = "tlds" },
-    { name = "tqdm" },
-    { name = "ua-parser" },
-    { name = "vobject" },
-    { name = "webauthn" },
-    { name = "zeep" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/2c/4d/8a6bbefea56997879a2565f26710f947fe323ff55a5d1b254445a02baf38/pretix-2026.7.4.tar.gz", hash = "sha256:376cd155a86aeb06bcf9853daa346e9d39ff0d96d8a470815dd6875dbbfc432d", size = 19106021, upload-time = "2026-11-10T13:09:47.122Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/92/65/a0ee8845dd48c52c178dca2a01dfe66185b518eedcfc6b2ce43004f1b1dc/pretix-2026.7.4-py3-none-any.whl", hash = "sha256:254c049b6a4168021b218638ea0ab3f10063eb35f302a5a61c9fef9973a53d8c", size = 39097937, upload-time = "2026-11-10T13:09:42.376Z" },
-]
-
-[[package]]
-name = "pretix"
-version = "2026.8.2"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-dependencies = [
-    { name = "arabic-reshaper" },
-    { name = "babel" },
-    { name = "beautifulsoup4" },
-    { name = "bleach" },
-    { name = "celery" },
-    { name = "chardet" },
-    { name = "cryptography" },
-    { name = "css-inline", version = "0.21.3", source = { registry = "https://pypi.org/simple" } },
-    { name = "defusedcsv" },
-    { name = "django", extra = ["argon2"], marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "django", extra = ["argon2"], marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "django-bootstrap3", version = "26.2", source = { registry = "https://pypi.org/simple" } },
-    { name = "django-compressor" },
-    { name = "django-countries", version = "9.1.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-compressor", version = "4.6.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-countries" },
     { name = "django-filter", version = "26.1", source = { registry = "https://pypi.org/simple" } },
     { name = "django-formset-js-improved" },
     { name = "django-formtools" },
     { name = "django-hierarkey" },
     { name = "django-hijack" },
-    { name = "django-i18nfield" },
+    { name = "django-i18nfield", version = "1.11.0", source = { registry = "https://pypi.org/simple" } },
     { name = "django-libsass" },
-    { name = "django-localflavor", version = "5.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-localflavor" },
     { name = "django-markup" },
     { name = "django-oauth-toolkit" },
     { name = "django-otp" },
     { name = "django-phonenumber-field" },
     { name = "django-querytagger" },
     { name = "django-redis" },
-    { name = "django-scopes" },
-    { name = "django-statici18n", version = "2.8.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-scopes", version = "2.1.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-statici18n" },
     { name = "djangorestframework", version = "3.17.2", source = { registry = "https://pypi.org/simple" } },
-    { name = "dnspython" },
+    { name = "dnspython", version = "2.8.0", source = { registry = "https://pypi.org/simple" } },
     { name = "drf-ujson2" },
     { name = "geoip2" },
     { name = "importlib-metadata" },
     { name = "isoweek" },
     { name = "jsonschema" },
-    { name = "kombu" },
+    { name = "kombu", version = "5.6.2", source = { registry = "https://pypi.org/simple" } },
     { name = "libsass" },
     { name = "lxml" },
     { name = "markdown", version = "3.11", source = { registry = "https://pypi.org/simple" } },
@@ -3030,12 +3010,12 @@ dependencies = [
     { name = "phonenumberslite" },
     { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" } },
     { name = "pretix-plugin-build" },
-    { name = "protobuf", version = "7.36.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "protobuf" },
     { name = "psycopg2-binary" },
     { name = "pycountry" },
     { name = "pycparser", version = "3.0", source = { registry = "https://pypi.org/simple" } },
     { name = "pycryptodome", version = "3.23.0", source = { registry = "https://pypi.org/simple" } },
-    { name = "pyjwt", version = "2.15.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "pyjwt" },
     { name = "pypdf", version = "6.19.0", source = { registry = "https://pypi.org/simple" } },
     { name = "python-bidi" },
     { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" } },
@@ -3044,27 +3024,27 @@ dependencies = [
     { name = "pyuca" },
     { name = "qrcode" },
     { name = "redis" },
-    { name = "reportlab" },
+    { name = "reportlab", version = "5.0.1", source = { registry = "https://pypi.org/simple" } },
     { name = "requests" },
     { name = "sentry-sdk", version = "2.70.0", source = { registry = "https://pypi.org/simple" } },
     { name = "sepaxml" },
     { name = "stripe" },
     { name = "text-unidecode" },
-    { name = "tlds" },
+    { name = "tlds", version = "2026102900", source = { registry = "https://pypi.org/simple" } },
     { name = "tqdm" },
     { name = "ua-parser" },
     { name = "vobject" },
     { name = "webauthn" },
     { name = "zeep" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9a/ae/837461f68774872ec0dc064d034b7c6a00b40fe9ffb093bbeb791fde989f/pretix-2026.8.2.tar.gz", hash = "sha256:86a6a974f5b454930de4937bde89bdca1a2b83941ae9c576e5e7e38381a4a0b6", size = 19336017, upload-time = "2026-11-10T13:10:06.022Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ee/5e/042d04510f29ae8190a9a23adce86604836d981a0154482001620cd5cce3/pretix-2026.8.6.tar.gz", hash = "sha256:1999dccf0725e9d9fba550f255e126182ee551bae55bf3a56534e5cef8e564f6", size = 19342425, upload-time = "2026-12-18T15:44:49.041Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/14/be/0690926269622f1155554eb14cc53ca0593e0457fde185e3162c16aa15ca/pretix-2026.8.2-py3-none-any.whl", hash = "sha256:158739bdf8579b433d667341036cc78fef2e2f08bfde599209f0b8c53b60de43", size = 39528964, upload-time = "2026-11-10T13:10:02.046Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/ad/5511d5ac4531404a6be42ae896fc6422350f4c3829d74637640152d2d459/pretix-2026.8.6-py3-none-any.whl", hash = "sha256:6b0ef71aa71a287a7ff52b6c360f950a7fdcfe138ab3e92600378d5e78709a37", size = 39531520, upload-time = "2026-12-18T15:44:44.625Z" },
 ]
 
 [[package]]
 name = "pretix"
-version = "2026.9.1"
+version = "2026.9.5"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
     "python_full_version >= '3.15'",
@@ -3074,7 +3054,7 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "arabic-reshaper" },
+    { name = "arabic-reshaper", version = "3.0.1", source = { registry = "https://pypi.org/simple" } },
     { name = "babel" },
     { name = "beautifulsoup4" },
     { name = "bleach" },
@@ -3083,34 +3063,34 @@ dependencies = [
     { name = "cryptography" },
     { name = "css-inline", version = "0.22.1", source = { registry = "https://pypi.org/simple" } },
     { name = "defusedcsv" },
-    { name = "django", extra = ["argon2"], marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "django", extra = ["argon2"], marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
     { name = "django-bootstrap3", version = "26.3", source = { registry = "https://pypi.org/simple" } },
-    { name = "django-compressor" },
-    { name = "django-countries", version = "9.1.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-compressor", version = "4.6.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-countries" },
     { name = "django-filter", version = "26.2", source = { registry = "https://pypi.org/simple" } },
     { name = "django-formset-js-improved" },
     { name = "django-formtools" },
     { name = "django-hierarkey" },
     { name = "django-hijack" },
-    { name = "django-i18nfield" },
+    { name = "django-i18nfield", version = "1.11.0", source = { registry = "https://pypi.org/simple" } },
     { name = "django-libsass" },
-    { name = "django-localflavor", version = "5.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-localflavor" },
     { name = "django-markup" },
     { name = "django-oauth-toolkit" },
     { name = "django-otp" },
     { name = "django-phonenumber-field" },
     { name = "django-querytagger" },
     { name = "django-redis" },
-    { name = "django-scopes" },
-    { name = "django-statici18n", version = "2.8.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-scopes", version = "2.1.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-statici18n" },
     { name = "djangorestframework", version = "3.18.3", source = { registry = "https://pypi.org/simple" } },
-    { name = "dnspython" },
+    { name = "dnspython", version = "2.8.0", source = { registry = "https://pypi.org/simple" } },
     { name = "drf-ujson2" },
     { name = "geoip2" },
     { name = "importlib-metadata" },
     { name = "isoweek" },
     { name = "jsonschema" },
-    { name = "kombu" },
+    { name = "kombu", version = "5.6.2", source = { registry = "https://pypi.org/simple" } },
     { name = "libsass" },
     { name = "lxml" },
     { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" } },
@@ -3123,12 +3103,12 @@ dependencies = [
     { name = "phonenumberslite" },
     { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" } },
     { name = "pretix-plugin-build" },
-    { name = "protobuf", version = "7.36.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "protobuf" },
     { name = "psycopg2-binary" },
     { name = "pycountry" },
     { name = "pycparser", version = "3.11", source = { registry = "https://pypi.org/simple" } },
     { name = "pycryptodome", version = "3.24.1", source = { registry = "https://pypi.org/simple" } },
-    { name = "pyjwt", version = "2.15.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "pyjwt" },
     { name = "pypdf", version = "6.20.1", source = { registry = "https://pypi.org/simple" } },
     { name = "python-bidi" },
     { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" } },
@@ -3137,22 +3117,114 @@ dependencies = [
     { name = "pyuca" },
     { name = "qrcode" },
     { name = "redis" },
-    { name = "reportlab" },
+    { name = "reportlab", version = "5.0.1", source = { registry = "https://pypi.org/simple" } },
     { name = "requests" },
     { name = "sentry-sdk", version = "2.71.0", source = { registry = "https://pypi.org/simple" } },
     { name = "sepaxml" },
     { name = "stripe" },
     { name = "text-unidecode" },
-    { name = "tlds" },
+    { name = "tlds", version = "2026102900", source = { registry = "https://pypi.org/simple" } },
     { name = "tqdm" },
     { name = "ua-parser" },
     { name = "vobject" },
     { name = "webauthn" },
     { name = "zeep" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/39/46/1f295fb23ae0fd39bda402da4e3d55b223b3fba521722433eaa42a7c9b19/pretix-2026.9.1.tar.gz", hash = "sha256:ef45a8a741f814018f12605ac94d656237da80780ded5cd3de39ea04a322b46f", size = 19399808, upload-time = "2026-11-10T13:11:10.108Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/08/e1/cbafcaf49fa564e1bc5a2bcf9f470f040ef452cf54b1ecee8da5247e22fc/pretix-2026.9.5.tar.gz", hash = "sha256:7d1f008009b4e89ba47efb965ce8d7294a2140ddb091bff76d08b925a046179d", size = 19406733, upload-time = "2026-12-18T15:53:31.022Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/91/59/4ec5444c7bec437ff56eda6a537a473ce7b23bcf1508df4c5aecf5b2de5b/pretix-2026.9.1-py3-none-any.whl", hash = "sha256:2bbd6694346f145f38f8406f66dc42126246cfc91fffac507b8f01b0259fec56", size = 39680773, upload-time = "2026-11-10T13:11:05.567Z" },
+    { url = "https://files.pythonhosted.org/packages/96/ba/d8f7e0d0922981113ffccad55cc4268f51200328c2c2bca62a4ef8fc1272/pretix-2026.9.5-py3-none-any.whl", hash = "sha256:df9ee213b8a62d6322ef59d8f01944406d84f1225bb89829e1fbc2f0c97d588e", size = 39683176, upload-time = "2026-12-18T15:53:27.05Z" },
+]
+
+[[package]]
+name = "pretix"
+version = "2026.10.2"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+dependencies = [
+    { name = "arabic-reshaper", version = "3.1.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "babel" },
+    { name = "beautifulsoup4" },
+    { name = "bleach" },
+    { name = "celery" },
+    { name = "chardet" },
+    { name = "cryptography" },
+    { name = "css-inline", version = "0.25.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "defusedcsv" },
+    { name = "django", extra = ["argon2"], marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "django-bootstrap3", version = "26.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-compressor", version = "4.7.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-countries" },
+    { name = "django-filter", version = "26.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-formset-js-improved" },
+    { name = "django-formtools" },
+    { name = "django-hierarkey" },
+    { name = "django-hijack" },
+    { name = "django-i18nfield", version = "1.12.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-libsass" },
+    { name = "django-localflavor" },
+    { name = "django-markup" },
+    { name = "django-oauth-toolkit" },
+    { name = "django-otp" },
+    { name = "django-phonenumber-field" },
+    { name = "django-querytagger" },
+    { name = "django-redis" },
+    { name = "django-scopes", version = "2.2.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "django-statici18n" },
+    { name = "djangorestframework", version = "3.18.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "dnspython", version = "2.9.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "drf-ujson2" },
+    { name = "geoip2" },
+    { name = "isoweek" },
+    { name = "jsonschema" },
+    { name = "kombu", version = "5.7.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "libsass" },
+    { name = "lxml" },
+    { name = "markdown", version = "3.11.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "mt-940" },
+    { name = "oauthlib" },
+    { name = "openpyxl" },
+    { name = "packaging" },
+    { name = "paypal-checkout-serversdk" },
+    { name = "paypalrestsdk" },
+    { name = "phonenumberslite" },
+    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "pretix-plugin-build" },
+    { name = "protobuf" },
+    { name = "psycopg2-binary" },
+    { name = "pycountry" },
+    { name = "pycparser", version = "3.12", source = { registry = "https://pypi.org/simple" } },
+    { name = "pycryptodome", version = "3.24.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "pyjwt" },
+    { name = "pypdf", version = "6.21.4", source = { registry = "https://pypi.org/simple" } },
+    { name = "python-bidi" },
+    { name = "python-dateutil", version = "4.0.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "pytz" },
+    { name = "pytz-deprecation-shim" },
+    { name = "pyuca" },
+    { name = "qrcode" },
+    { name = "redis" },
+    { name = "reportlab", version = "5.1.3", source = { registry = "https://pypi.org/simple" } },
+    { name = "requests" },
+    { name = "sentry-sdk", version = "2.75.0", source = { registry = "https://pypi.org/simple" } },
+    { name = "sepaxml" },
+    { name = "stripe" },
+    { name = "text-unidecode" },
+    { name = "tlds", version = "2026112100", source = { registry = "https://pypi.org/simple" } },
+    { name = "tqdm" },
+    { name = "ua-parser" },
+    { name = "vobject" },
+    { name = "webauthn" },
+    { name = "zeep" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/a0/6c/5aef07e8ed3f778af82033983f04d463c205dd6aa53b061f7637b9003f9b/pretix-2026.10.2.tar.gz", hash = "sha256:c390b3e982e5db7c7c10f28dac808c04033c55b233e6552af667a0af6cea0e60", size = 19468266, upload-time = "2026-12-18T15:42:12.698Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3e/a3/b77053e6c2183509d2c782037659050cd6071bee9f85b483528d38ebee59/pretix-2026.10.2-py3-none-any.whl", hash = "sha256:67f232ce3f6b6b106c426e2f9debb5893decbf0820b855b3e2c158a422c63d5c", size = 39829226, upload-time = "2026-12-18T15:42:06.696Z" },
 ]
 
 [[package]]
@@ -3190,14 +3262,14 @@ dev = [
     { name = "pep8-naming" },
     { name = "setuptools" },
 ]
-pretix-2026-7 = [
-    { name = "pretix", version = "2026.7.4", source = { registry = "https://pypi.org/simple" } },
+pretix-2026-10 = [
+    { name = "pretix", version = "2026.10.2", source = { registry = "https://pypi.org/simple" } },
 ]
 pretix-2026-8 = [
-    { name = "pretix", version = "2026.8.2", source = { registry = "https://pypi.org/simple" } },
+    { name = "pretix", version = "2026.8.6", source = { registry = "https://pypi.org/simple" } },
 ]
 pretix-2026-9 = [
-    { name = "pretix", version = "2026.9.1", source = { registry = "https://pypi.org/simple" } },
+    { name = "pretix", version = "2026.9.5", source = { registry = "https://pypi.org/simple" } },
 ]
 test = [
     { name = "pytest" },
@@ -3224,9 +3296,9 @@ dev = [
     { name = "pep8-naming", specifier = "==0.15.1" },
     { name = "setuptools", specifier = "==84.2.1" },
 ]
-pretix-2026-7 = [{ name = "pretix", specifier = "==2026.7.4" }]
-pretix-2026-8 = [{ name = "pretix", specifier = "==2026.8.2" }]
-pretix-2026-9 = [{ name = "pretix", specifier = "==2026.9.1" }]
+pretix-2026-10 = [{ name = "pretix", specifier = "==2026.10.2" }]
+pretix-2026-8 = [{ name = "pretix", specifier = "==2026.8.6" }]
+pretix-2026-9 = [{ name = "pretix", specifier = "==2026.9.5" }]
 test = [
     { name = "pytest", specifier = "==9.2.0" },
     { name = "pytest-django", specifier = "==4.14.0" },
@@ -3374,37 +3446,8 @@ wheels = [
 
 [[package]]
 name = "protobuf"
-version = "7.35.1"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-sdist = { url = "https://files.pythonhosted.org/packages/da/01/9ef0afd7999eb9badb3a768b4aedd78c86d4c65cfaf1958ab276199e76b4/protobuf-7.35.1.tar.gz", hash = "sha256:ce115a26fe0c39a2c29973d914d327e516a6455464489fe3cd1e51a1b354f81a", size = 458717, upload-time = "2026-06-11T21:55:40.257Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/10/03/8aeeb7458d22546bf64b5250ca1daeb5ff757d900e8e4a7476c6f0db843e/protobuf-7.35.1-cp310-abi3-macosx_10_9_universal2.whl", hash = "sha256:24f857477359a85c0c235261b8ba905fd51b2562f4a64ca1df5473f29850cbf6", size = 433226, upload-time = "2026-06-11T21:55:31.719Z" },
-    { url = "https://files.pythonhosted.org/packages/37/4b/dfb89eb0e652a1ff073c39a59fb5e3a83cfe9b57a2c83fa6d78270101767/protobuf-7.35.1-cp310-abi3-manylinux2014_aarch64.whl", hash = "sha256:11d6b0ec246892d85215b0a13ca6e0233cf5284b68f0ac02646427f4ff88a799", size = 328847, upload-time = "2026-06-11T21:55:34.035Z" },
-    { url = "https://files.pythonhosted.org/packages/0f/58/dc12f2cd484951524af6e3382c785869b9b3fb5e52ee95ae23add53ee8f9/protobuf-7.35.1-cp310-abi3-manylinux2014_s390x.whl", hash = "sha256:b73f9489a4b8b1c9cb1f8ed951c736392592edb24b9d6819f36d2e10b171d5b4", size = 344030, upload-time = "2026-06-11T21:55:34.941Z" },
-    { url = "https://files.pythonhosted.org/packages/e4/be/5b3cfe508bfab6761414ff944e3366eb13be4fd71efcd69450f89ba39f43/protobuf-7.35.1-cp310-abi3-manylinux2014_x86_64.whl", hash = "sha256:74758715c53d7158fb76caf4f0cfdacc5329a4b1bb994f865d6cf302d413a1c4", size = 327130, upload-time = "2026-06-11T21:55:35.921Z" },
-    { url = "https://files.pythonhosted.org/packages/d8/bc/6d6c7ba8709c85f8f2c390b2b118d6fb08a783676a572271851bf45a7d22/protobuf-7.35.1-cp310-abi3-win32.whl", hash = "sha256:353652e4efd0bca5b5fc2656abf8307ef351f0cf938c9eba09f0e09c20a25c30", size = 428945, upload-time = "2026-06-11T21:55:37.034Z" },
-    { url = "https://files.pythonhosted.org/packages/0a/19/8d0cb6f20a1ef7b18f1c8986ad5783f22f84cce39c6ce9a6e645ea55192e/protobuf-7.35.1-cp310-abi3-win_amd64.whl", hash = "sha256:230a75ddfc2de4806e56696ce9640c1cdfdb6543b7cfce98d42a4c0a0e7bdb87", size = 439996, upload-time = "2026-06-11T21:55:38.123Z" },
-    { url = "https://files.pythonhosted.org/packages/19/c7/5f7c636ec43e0c545e28d1f1db71990108306f7bdcb89f069ba97e428e7f/protobuf-7.35.1-py3-none-any.whl", hash = "sha256:4bc97768d8fe4ad6743c8a19403e314511ed9f6d13205b687e52421c023ac1b9", size = 171659, upload-time = "2026-06-11T21:55:39.155Z" },
-]
-
-[[package]]
-name = "protobuf"
 version = "7.36.2"
 source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
 sdist = { url = "https://files.pythonhosted.org/packages/d9/89/5b8517baa72f84a67b8a307ba953c91057af618bf40bf676f3c03551f8f0/protobuf-7.36.2.tar.gz", hash = "sha256:497d0463ff3316681da6c0b9e8d06cb465d61abce00b613ab42226175644d1bb", size = 512737, upload-time = "2026-09-17T20:07:59.326Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/32/72/98342feb672507c8f3a69e34b4fa8961f608edba5c1a48a6f47156d92cb5/protobuf-7.36.2-cp310-abi3-macosx_10_9_universal2.whl", hash = "sha256:cbc70b17ee27e28894c7fee8bb04be1abead49e936bc70eb60052531eee2079e", size = 456039, upload-time = "2026-09-17T20:07:51.542Z" },
@@ -3539,19 +3582,35 @@ name = "pycparser"
 version = "3.11"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
-    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version < '3.11.5' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9'",
-    "python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-7' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/da/a8/c5fdbeee588bb8ada9458774f43adf1bdd30bd59157055142183e769a024/pycparser-3.11.tar.gz", hash = "sha256:d875f09c3507d00e1aba0eecc6dcadc1352f30fff09dc6bff2f1c2935e97c2bc", size = 113796, upload-time = "2026-10-09T12:56:59.539Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/90/11/0e6f11117525ff0eec40ebac3d313376f102df93ca44ad9e893ee85e4f89/pycparser-3.11-py3-none-any.whl", hash = "sha256:51d5a8ba2be0bbe440b99d2112604c95bbbc3c2748a64260186c541e1729cd80", size = 51178, upload-time = "2026-10-09T12:56:58.131Z" },
+]
+
+[[package]]
+name = "pycparser"
+version = "3.12"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.14.*' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.13.*' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version < '3.11.5' and extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version >= '3.15' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.14.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version == '3.13.*' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+    "python_full_version < '3.13' and extra != 'group-15-pretix-sattleme-pretix-2026-10' and extra != 'group-15-pretix-sattleme-pretix-2026-8' and extra != 'group-15-pretix-sattleme-pretix-2026-9'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/cb/27/eeb9f307bf07060f3d9f9aa0fb8c15b01bdfded0a941e4b2719c7f94cacd/pycparser-3.12.tar.gz", hash = "sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6", size = 158785, upload-time = "2026-10-22T13:40:03.56Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl", hash = "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e", size = 62600, upload-time = "2026-10-22T13:40:02.021Z" },
 ]
 
 [[package]]
@@ -3657,31 +3716,8 @@ wheels = [
 
 [[package]]
 name = "pyjwt"
-version = "2.13.0"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-sdist = { url = "https://files.pythonhosted.org/packages/3b/81/58d0ac84e1ef3a3843791d6954d94c0b33d526c75eeb1efbce9d0a4c4077/pyjwt-2.13.0.tar.gz", hash = "sha256:41571c89ca91598c79e8ef18a2d07367d4810fbbd6f637794879baf1b7703423", size = 107515, upload-time = "2026-05-21T19:54:36.618Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/a3/5e/ecf12fdb62546d64385c158514e9b2b671f7832108ef2ecd2020ce0af2d1/pyjwt-2.13.0-py3-none-any.whl", hash = "sha256:66adcc2aff09b3f1bbd95fc1e1577df8ac8723c978552fd43304c8a290ac5728", size = 31274, upload-time = "2026-05-21T19:54:35.362Z" },
-]
-
-[[package]]
-name = "pyjwt"
 version = "2.15.1"
 source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
 sdist = { url = "https://files.pythonhosted.org/packages/43/ea/5194e52748b0da83d71e082d75496eaec6e58f419f5e184786ded517e6a9/pyjwt-2.15.1.tar.gz", hash = "sha256:4f259e80cdfb6b3fc18a7de51fd1ef9ec79652f25019bae68975ca2468a34df8", size = 121252, upload-time = "2026-09-28T18:40:42.598Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/50/ca/44de4e75f8aadc457f0634be3b542815078ded46dca30efb960edeecad6e/pyjwt-2.15.1-py3-none-any.whl", hash = "sha256:42d59d631f7768a1028a64c7ff581a9bf7519804daf91fc5b6c56e30eec5e193", size = 33860, upload-time = "2026-09-28T18:40:41.429Z" },
@@ -3698,22 +3734,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/3f/e8/7325d258199b159eb2c03fe32107533e2832e70e63f4fb88a6aa00023201/pyopenssl-26.4.0.tar.gz", hash = "sha256:28dfcce0162b9211413e26dfbfdf1d24317fbeba18fc93c12400a1856b2a0bc7", size = 182046, upload-time = "2026-08-01T19:50:50.512Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/51/ad/2cf6d3fa2fae5c79e1ed9960c0d42badd0f94d81dd12b50604cdc839e648/pyopenssl-26.4.0-py3-none-any.whl", hash = "sha256:f0eb0cb2d581d3ad2b9c489468485e7f2ab6727d08401bcf9d824c3caddf3c1c", size = 56026, upload-time = "2026-08-01T19:50:48.94Z" },
-]
-
-[[package]]
-name = "pypdf"
-version = "6.5.0"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-sdist = { url = "https://files.pythonhosted.org/packages/4d/9b/db1056a54eda8cd44f9e5128e87e1142cb328295dad92bbec0d39f251641/pypdf-6.5.0.tar.gz", hash = "sha256:9e78950906380ae4f2ce1d9039e9008098ba6366a4d9c7423c4bdbd6e6683404", size = 5277655, upload-time = "2025-12-21T11:07:19.876Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/de/db/f2e7703791a1f32532618b82789ddddb7173b9e22d97e34cc11950d8e330/pypdf-6.5.0-py3-none-any.whl", hash = "sha256:9cef8002aaedeecf648dfd9ff1ce38f20ae8d88e2534fced6630038906440b25", size = 329560, upload-time = "2025-12-21T11:07:18.173Z" },
 ]
 
 [[package]]
@@ -3749,6 +3769,22 @@ wheels = [
 ]
 
 [[package]]
+name = "pypdf"
+version = "6.21.4"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/1e/e1/ec8f4d155c997c45917153a5521e60d6ee6389d68abdcbc8e44e564caffc/pypdf-6.21.4.tar.gz", hash = "sha256:c8817e3f888d47a087872ded69812c1ef30cacb871d6e053e0c00bbaf0bc2163", size = 7109255, upload-time = "2026-10-28T17:00:54.81Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/3f/4b/77e8ad4ac42c9d93600f40541a50e9feb3a61d2bbee2d76f659346072051/pypdf-6.21.4-py3-none-any.whl", hash = "sha256:33e4fb41ca352810eb4e9838aa0d82d6888a5f8bf682f43e99cce5faa666255c", size = 410430, upload-time = "2026-10-28T17:00:53.146Z" },
+]
+
+[[package]]
 name = "pyproject-hooks"
 version = "1.3.3"
 source = { registry = "https://pypi.org/simple" }
@@ -3762,7 +3798,7 @@ name = "pytest"
 version = "9.2.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "iniconfig" },
     { name = "packaging" },
     { name = "pluggy" },
@@ -3915,7 +3951,7 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "six", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
+    { name = "six", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/66/c0/0c8b6ad9f17a802ee498c46e004a0eb49bc148f2fd230864601a86dcf6db/python-dateutil-2.9.0.post0.tar.gz", hash = "sha256:37dd54208da7e1cd875388217d5e00ebd4179249f90fb72437e91a35459a0ad3", size = 342432, upload-time = "2024-03-01T18:36:20.211Z" }
 wheels = [
@@ -3934,12 +3970,31 @@ resolution-markers = [
     "python_full_version < '3.11.5'",
 ]
 dependencies = [
-    { name = "six", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
-    { name = "tzdata", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "six", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "tzdata", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/0e/df/f15f80383f152452d8985b36d95cb8751f901a3e0ff4cd27f7e118f168e2/python_dateutil-3.0.0.tar.gz", hash = "sha256:7ebcb3c29a92f3ceafe79a7a48a5c45677e9e004bbeec5742ac0bbb00560b7a2", size = 271066, upload-time = "2026-10-21T23:41:45.075Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/5a/17/cebee01d1c0c1441174cf0456ddc91b280d79acb65340c05e41d77866ee8/python_dateutil-3.0.0-py2.py3-none-any.whl", hash = "sha256:3c79630202e4152c6add678446984236efe4f57e84d8e892aab0637bab82e9fd", size = 94659, upload-time = "2026-10-21T23:41:43.431Z" },
+]
+
+[[package]]
+name = "python-dateutil"
+version = "4.0.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+dependencies = [
+    { name = "tzdata", marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/18/39/b3927f3616f6223832f9b760e4208e8a7c7e1dea2b4d9ad7d32a5d214c3a/python_dateutil-4.0.0.tar.gz", hash = "sha256:d7295ff14fdc0f92f662100bfb6c551d160ca090f2939f1ec5b9794265c03f06", size = 250419, upload-time = "2026-11-01T07:02:42.426Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/2f/a9/52b89563d154433d79b51ed1eb4842bf7334cb2696891a7fe135618853d7/python_dateutil-4.0.0-py3-none-any.whl", hash = "sha256:a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c", size = 92853, upload-time = "2026-11-01T07:02:40.797Z" },
 ]
 
 [[package]]
@@ -4020,7 +4075,7 @@ name = "qrcode"
 version = "8.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8') or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9') or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/8f/b2/7fc2931bfae0af02d5f53b174e9cf701adbb35f39d69c2af63d4a39f81a9/qrcode-8.2.tar.gz", hash = "sha256:35c3f2a4172b33136ab9f6b3ef1c00260dd2f66f858f24d88418a015f446506c", size = 43317, upload-time = "2025-05-01T15:44:24.726Z" }
 wheels = [
@@ -4110,14 +4165,41 @@ wheels = [
 name = "reportlab"
 version = "5.0.1"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 dependencies = [
     { name = "charset-normalizer" },
-    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
-    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "pillow", version = "12.3.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/4a/51/dbe28534ae12c852f61be91f039f343305fd1f34f1c66b8de75afae7a525/reportlab-5.0.1.tar.gz", hash = "sha256:ebd13154be1c8515e665de70bd2d303ae9ddc3ef47e44afd5116441ca0283a26", size = 3945711, upload-time = "2026-08-20T13:48:16.461Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/db/cb/dacbc268cb68d0428ea2cbd85266195a9ab3e677449589ddae59bd7542ac/reportlab-5.0.1-py3-none-any.whl", hash = "sha256:1c36e6bb0e71780c72331eba60da7f602e8d4389a8723825af71342e49d791e8", size = 1957258, upload-time = "2026-08-20T13:48:14.026Z" },
+]
+
+[[package]]
+name = "reportlab"
+version = "5.1.3"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+dependencies = [
+    { name = "charset-normalizer" },
+    { name = "pillow", version = "13.0.0", source = { registry = "https://pypi.org/simple" } },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/c0/03/60e7eff172e60f468638dc1c025e379dcca36c045ba2f12ad75b6a5fe410/reportlab-5.1.3.tar.gz", hash = "sha256:8e6a2d0fb4841072f214a147dcc4ea639e8e276f34e9742fbd1028495bd7aa6a", size = 3789869, upload-time = "2026-12-01T09:55:11.19Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/a7/83/2aad21e8b33e2a3e04e20cf2b3d59bbd5951fce9e35a7818618f0b0a65ae/reportlab-5.1.3-py3-none-any.whl", hash = "sha256:1e2f6879aa1c62c329620f2658204a2bf48dd4203d03d2b221b43aa466deb372", size = 2017595, upload-time = "2026-12-01T09:55:08.624Z" },
 ]
 
 [[package]]
@@ -4375,26 +4457,6 @@ dev = [
 
 [[package]]
 name = "sentry-sdk"
-version = "2.66.1"
-source = { registry = "https://pypi.org/simple" }
-resolution-markers = [
-    "python_full_version >= '3.15'",
-    "python_full_version == '3.14.*'",
-    "python_full_version == '3.13.*'",
-    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
-    "python_full_version < '3.11.5'",
-]
-dependencies = [
-    { name = "certifi" },
-    { name = "urllib3" },
-]
-sdist = { url = "https://files.pythonhosted.org/packages/7f/6f/d59cad0889d15fde85254cf58e701484de3f3f0406003b3197746910b19b/sentry_sdk-2.66.1.tar.gz", hash = "sha256:f882fb08710c5f8bfc603aafa3e901b384009a19cc3f76a572b863392ee81cdc", size = 940543, upload-time = "2026-07-22T12:26:54.553Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/89/d3/726bd88f0eece09ddf431bea4c9191c18e7a8d070b854eb0014d447712ee/sentry_sdk-2.66.1-py3-none-any.whl", hash = "sha256:86002793161d9a95ef04bdd8d442e9bfece5d989b755f05d6360215094a7aff6", size = 505555, upload-time = "2026-07-22T12:26:52.71Z" },
-]
-
-[[package]]
-name = "sentry-sdk"
 version = "2.70.0"
 source = { registry = "https://pypi.org/simple" }
 resolution-markers = [
@@ -4431,6 +4493,26 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/67/93/9ef70bfb7346c778caf09b7cd10c17c33f601f2d17019fa1aedcda738b5f/sentry_sdk-2.71.0.tar.gz", hash = "sha256:7beb27a22f06396f3a05510c3da6ea10e1c79e02e859993c27ce4ff074e296d6", size = 1052358, upload-time = "2026-09-28T14:04:00.645Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/a4/f6/b3e68b2e08e9a52e6c8a279ca2fc0d3a535f3886222375f54ef9efbd694d/sentry_sdk-2.71.0-py3-none-any.whl", hash = "sha256:9ed36b4c206048aa67b5ddba0a6e28d59fc55cf10d60f5f7aea2c3917184bf4a", size = 534254, upload-time = "2026-09-28T14:03:58.668Z" },
+]
+
+[[package]]
+name = "sentry-sdk"
+version = "2.75.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+dependencies = [
+    { name = "certifi" },
+    { name = "urllib3" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/d2/95/121b20d75e738d249a0e26e6476a2acb178673e8228002748fc0cd85ce55/sentry_sdk-2.75.0.tar.gz", hash = "sha256:c38ac2d4b2435c11da821e173bb9d9088c98f41ae92f559ce0e424170a8e1a29", size = 1092308, upload-time = "2026-11-12T13:24:13.977Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ec/ee/fbfe67386d64a7218013c8346b88b89d72f279b4ddb434ed5e94bea3d389/sentry_sdk-2.75.0-py3-none-any.whl", hash = "sha256:9a10e97de2cbd42ad7e4a6e02a0d5af19de9811eb02445077d41ba14c08e170c", size = 555165, upload-time = "2026-11-12T13:24:11.923Z" },
 ]
 
 [[package]]
@@ -4526,9 +4608,32 @@ wheels = [
 name = "tlds"
 version = "2026102900"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
 sdist = { url = "https://files.pythonhosted.org/packages/85/bb/bd85adea96f4755346a24cf2b239651c22b506be5d4482a15b8f627fdf16/tlds-2026102900.tar.gz", hash = "sha256:296525821ee8fa076a908c0024a23de79fb60147e302869c76226fe315a50842", size = 7867, upload-time = "2026-10-30T10:54:35.244Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/90/e3/19ed1be1aa9aec3dd75e8ede0e2a29f53808305aca24ffe5282581f30fea/tlds-2026102900-py2.py3-none-any.whl", hash = "sha256:3413bd6b7067f5e25392a32575030b0796cbac4dba6ceef5b13f3c8745b05cb8", size = 8060, upload-time = "2026-10-30T10:54:33.39Z" },
+]
+
+[[package]]
+name = "tlds"
+version = "2026112100"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.15'",
+    "python_full_version == '3.14.*'",
+    "python_full_version == '3.13.*'",
+    "python_full_version >= '3.11.5' and python_full_version < '3.13'",
+    "python_full_version < '3.11.5'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/42/c6/e8b4ae743b92d6ad022a264f1e64b41108e79542f604d1afb1ae0da4dec6/tlds-2026112100.tar.gz", hash = "sha256:1fa0b14fbe7c995b7d5277cd68736e12b32bea259967bab9c961f14e47408c4f", size = 7872, upload-time = "2026-11-22T12:40:14.459Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/81/48/ac08b428ce796ba8f31d391f736a536951d091787fcfb6389c2c81c8ee37/tlds-2026112100-py2.py3-none-any.whl", hash = "sha256:a0b5049e4854457400d2dd357ab2aa581017a58e2eae35cf01834a87ef862df7", size = 8055, upload-time = "2026-11-22T12:40:12.677Z" },
 ]
 
 [[package]]
@@ -4735,8 +4840,9 @@ name = "vobject"
 version = "0.9.9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-7' or extra == 'group-15-pretix-sattleme-pretix-2026-8'" },
-    { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-7' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "python-dateutil", version = "2.9.0.post0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-8' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
+    { name = "python-dateutil", version = "3.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-9' or (extra == 'group-15-pretix-sattleme-pretix-2026-10' and extra == 'group-15-pretix-sattleme-pretix-2026-8')" },
+    { name = "python-dateutil", version = "4.0.0", source = { registry = "https://pypi.org/simple" }, marker = "extra == 'group-15-pretix-sattleme-pretix-2026-10' or (extra == 'group-15-pretix-sattleme-pretix-2026-8' and extra == 'group-15-pretix-sattleme-pretix-2026-9')" },
     { name = "pytz" },
     { name = "six" },
 ]

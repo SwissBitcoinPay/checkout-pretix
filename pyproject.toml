@@ -67,7 +67,7 @@ namespaces = true
 # uv.lock pins every package of these groups exactly, with its hashes, and the CI installs it as
 # it is: `dev` for the checks and the build (`uv sync --locked --no-install-project`), and for the
 # tests `test` with one of the pretix versions this plugin supports (`--group test --group
-# pretix-2026-9`), the plugin and its pinned SDK being built from the lockfile's tools.
+# pretix-2026-10`), the plugin and its pinned SDK being built from the lockfile's tools.
 [dependency-groups]
 test = [
     "pytest==9.2.0",
@@ -75,9 +75,9 @@ test = [
 ]
 # The feature releases pretix publishes security fixes for (its release cycle: the last three),
 # each at its latest bugfix release.
-pretix-2026-7 = ["pretix==2026.7.4"]
-pretix-2026-8 = ["pretix==2026.8.2"]
-pretix-2026-9 = ["pretix==2026.9.1"]
+pretix-2026-8 = ["pretix==2026.8.6"]
+pretix-2026-9 = ["pretix==2026.9.5"]
+pretix-2026-10 = ["pretix==2026.10.2"]
 dev = [
     # The build's reader of the catalogs (scripts/translations.py).
     "babel==2.18.0",
@@ -143,7 +143,7 @@ required-version = ">=0.12.18"
 exclude-newer = "7 days"
 # One version of pretix at a time in an environment.
 conflicts = [
-    [{ group = "pretix-2026-7" }, { group = "pretix-2026-8" }, { group = "pretix-2026-9" }],
+    [{ group = "pretix-2026-8" }, { group = "pretix-2026-9" }, { group = "pretix-2026-10" }],
 ]
 # Built in the environment, with the build tools of the lockfile (their hashes checked), never in
 # an isolated one whose tools would be resolved apart from it: this plugin, the SDK of sdk/, and

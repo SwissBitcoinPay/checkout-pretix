@@ -81,10 +81,10 @@ jobs:
         # Each pretix version of the lockfile's groups (pyproject.toml), and each Python version
         # they support: each version once, and each test on PostgreSQL once.
         include:
-          - {python: "3.11", pretix: "2026.7", database: sqlite}
-          - {python: "3.12", pretix: "2026.8", database: sqlite}
-          - {python: "3.13", pretix: "2026.9", database: postgresql}
-          - {python: "3.14", pretix: "2026.9", database: sqlite}
+          - {python: "3.11", pretix: "2026.8", database: sqlite}
+          - {python: "3.12", pretix: "2026.9", database: sqlite}
+          - {python: "3.13", pretix: "2026.10", database: postgresql}
+          - {python: "3.14", pretix: "2026.10", database: sqlite}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -127,15 +127,15 @@ jobs:
       matrix:
         # pretix's own image of each version the plugin supports, pinned by its digest: without
         # task workers, and with Celery's (and Redis), as a production installation runs.
-        pretix: ["2026.7.4", "2026.8.2", "2026.9.1"]
+        pretix: ["2026.8.6", "2026.9.5", "2026.10.2"]
         celery: [false, true]
         include:
-          - pretix: "2026.7.4"
-            image: pretix/standalone:2026.7.4@sha256:2922d79376e7aa47514b8e3fa2e3ec479fa19b224c7dc14c505a8944233a30f5
-          - pretix: "2026.8.2"
-            image: pretix/standalone:2026.8.2@sha256:7ad5d7be46ecc249c380a18946b27657258554050d93127ae1ca429ffaaaed19
-          - pretix: "2026.9.1"
-            image: pretix/standalone:2026.9.1@sha256:5e0ccb514c7f16ccf4cb26c060049ae38de160e646e9a80f866a9f1d705701dc
+          - pretix: "2026.8.6"
+            image: pretix/standalone:2026.8.6@sha256:b142717f5d07f589cf04408e3f19256c206421bb53c86a9f5aa5b144ffa00113
+          - pretix: "2026.9.5"
+            image: pretix/standalone:2026.9.5@sha256:c1c6fe63bdde85abadc56608d1105f6bfbd61a80c28f68fa8940e4a007ccd0b7
+          - pretix: "2026.10.2"
+            image: pretix/standalone:2026.10.2@sha256:3aa8636a9f1ff26c0a8cd1c44f25e75ca98be035ecb8b6512ac805ad409c1cfb
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

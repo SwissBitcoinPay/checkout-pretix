@@ -20,7 +20,7 @@ if [ "${1:-}" = "--celery" ]; then
   mode=all
   shift
 fi
-image="${1:-pretix/standalone:2026.9.1@sha256:5e0ccb514c7f16ccf4cb26c060049ae38de160e646e9a80f866a9f1d705701dc}"
+image="${1:-pretix/standalone:2026.10.2@sha256:3aa8636a9f1ff26c0a8cd1c44f25e75ca98be035ecb8b6512ac805ad409c1cfb}"
 redis_image="redis:8.10.3-alpine@sha256:7958cfbb9d152f87dadfbc89f1b0b15938f0b81ff8982feb327476f4911935c3"
 postgres_image="postgres:16.15@sha256:9e2cf6287f25c3151f4c9421ccce2b17f3e60061c111a29165e0d2cdd9ff0a97"
 root="$(cd "$(dirname "$0")/.." && pwd)"

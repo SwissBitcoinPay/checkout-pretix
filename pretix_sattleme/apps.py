@@ -7,7 +7,7 @@ from . import __version__
 try:
     from pretix.base.plugins import PLUGIN_LEVEL_EVENT, PluginConfig
 except ImportError:
-    raise RuntimeError("Please use pretix 2026.7 or above to run this plugin!")
+    raise RuntimeError("Please use pretix 2026.8 or above to run this plugin!")
 
 
 class PluginApp(PluginConfig):
@@ -30,7 +30,7 @@ class PluginApp(PluginConfig):
         version = __version__
         category = "PAYMENT"
         level = PLUGIN_LEVEL_EVENT
-        compatibility = "pretix>=2026.7.0"
+        compatibility = "pretix>=2026.8.0"
         settings_links = [
             (
                 (gettext_lazy("Payment"), gettext_lazy("Bitcoin (sattle.me)")),
