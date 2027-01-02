@@ -34,7 +34,7 @@ def sdk_project():
 
 def test_pin_names_one_commit_of_checkout_python():
     data = pin()
-    assert data["repository"] == "https://github.com/sattleme/checkout-python"
+    assert data["repository"] == "https://github.com/SwissBitcoinPay/checkout-python"
     assert re.fullmatch("[0-9a-f]{40}", data["commit"])
     assert str(Version(data["version"])) == data["version"]
 

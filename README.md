@@ -4,7 +4,7 @@ A payment plugin for [pretix](https://pretix.eu): customers pay their orders in 
 Lightning or on-chain, and the bitcoin goes straight to the organizer's
 [sattle.me](https://sattle.me) wallet. It is built on the
 [sattle.me checkout SDK](https://pypi.org/project/sattleme-checkout/)
-([source](https://github.com/sattleme/checkout-python)), which makes and checks the invoices:
+([source](https://github.com/SwissBitcoinPay/checkout-python)), which makes and checks the invoices:
 no sattle.me server, no API key of a third party, and the integration key can make invoices that
 pay the organizer, never spend the funds.
 
@@ -27,7 +27,7 @@ pay the organizer, never spend the funds.
 1. At checkout, the customer chooses **Bitcoin** (or the name the organizer gives the method).
    Once they confirm their order, the plugin asks the SDK for the invoice of the payment: a
    Lightning invoice, a deposit address of the organizer's wallet, or both, depending on the
-   amount (see [the SDK](https://github.com/sattleme/checkout-python#on-chain-payments)).
+   amount (see [the SDK](https://github.com/SwissBitcoinPay/checkout-python#on-chain-payments)).
 2. The customer lands on a payment page of the shop, in its design and language: one QR code of
    the invoice (BIP-21 with `lightning=`, or `lightning:`), a button that opens their wallet with
    it, the Lightning invoice and the address to copy, the amount (in bitcoin, in sats and in the
@@ -67,7 +67,7 @@ the checkout so), and its copy buttons work there too.
     merchant chose none; and **api.blockcypher.com** for a transaction no check saw in time.
 
   Every request, and the handshake of each WebSocket, says `User-Agent: sattleme-Checkout/1`.
-  See the SDK's [What goes where](https://github.com/sattleme/checkout-python#what-goes-where).
+  See the SDK's [What goes where](https://github.com/SwissBitcoinPay/checkout-python#what-goes-where).
 
 ## Installation
 
@@ -122,7 +122,7 @@ maximum totals, sales channels, countries, hiding the method behind a link.
 
 **When the method is offered.** At checkout, and to a customer changing their order's payment
 method, only for a payment whose price the SDK takes (its
-[Prices in a currency](https://github.com/sattleme/checkout-python#prices-in-a-currency)): in a
+[Prices in a currency](https://github.com/SwissBitcoinPay/checkout-python#prices-in-a-currency)): in a
 currency of the SDK's table (`currency_digits`), for an amount (the order's total with this
 method's fee, or what the order owes then) of at most the decimals the SDK prices that currency
 with. In most currencies, that is every amount of pretix. In a few, the SDK prices in whole units
@@ -256,7 +256,7 @@ fails, the database goes away), the next check marks it paid, as pretix's backen
   fail for an invoice with a deposit address ("the integration was removed in the sattle.me
   app", in the payment's details) unless its Lightning invoice was paid: settle those in pretix
   by hand, from what the sattle.me app shows (the SDK's
-  [The key is a secret](https://github.com/sattleme/checkout-python#the-key-is-a-secret)).
+  [The key is a secret](https://github.com/SwissBitcoinPay/checkout-python#the-key-is-a-secret)).
 - **Payment links** carry a secret of the order tagged for this plugin (as pretix's own payment
   plugins do), compared in constant time: an order's code, or a link of another plugin, never
   opens them. Like the order's own link, a payment link opens the order: it is the customer's.
@@ -271,8 +271,8 @@ fails, the database goes away), the next check marks it paid, as pretix's backen
   own, or holds the keys of several merchants (events of different organizers, each with its
   key), restrict what it can reach to public addresses: a merchant's node on your network is then
   unreachable, and its fallback applies (see the SDK's
-  [Outbound requests](https://github.com/sattleme/checkout-python#what-goes-where) and
-  [The merchant's Bitcoin node](https://github.com/sattleme/checkout-python#the-merchants-bitcoin-node)).
+  [Outbound requests](https://github.com/SwissBitcoinPay/checkout-python#what-goes-where) and
+  [The merchant's Bitcoin node](https://github.com/SwissBitcoinPay/checkout-python#the-merchants-bitcoin-node)).
 - Report a vulnerability privately: see [SECURITY.md](SECURITY.md).
 
 ## Privacy
@@ -283,7 +283,7 @@ fails, the database goes away), the next check marks it paid, as pretix's backen
   state, what came, the confirmations, the transactions, the proof of payment). No name and no
   email address: the customer's are pretix's own.
 - **What the pretix server sends**, and to whom (the SDK's
-  [What goes where](https://github.com/sattleme/checkout-python#what-goes-where)):
+  [What goes where](https://github.com/SwissBitcoinPay/checkout-python#what-goes-where)):
   - the merchant's **Nostr relays**, encrypted for the merchant (NIP-44): each invoice, with its
     price and its note (the event's name and the order's code), which the merchant's app shows;
   - the merchant's **Lightning address** (breez.tips for a sattle.me account): asked for each
@@ -434,7 +434,7 @@ uv run --locked --no-sync python -m pytest tests -m "not postgresql"   # SQLite
   compiled catalog is GNU msgfmt's, byte for byte.
 - **The pinned SDK.** `sattleme-checkout` is a dependency of the package (`>=1.0,<2`):
   installations get it from PyPI. The development and the CI run the copy pinned in `sdk/` (the
-  SDK's own files at a commit of [checkout-python](https://github.com/sattleme/checkout-python),
+  SDK's own files at a commit of [checkout-python](https://github.com/SwissBitcoinPay/checkout-python),
   unchanged, with `sdk/PIN.json`: the commit, the version, each file's SHA-256), through
   `[tool.uv.sources]`; it is never distributed. Beside them, the SDK's vectors of the prices it
   takes (`sdk/spec/vectors/fiat.json`), which the tests run through the plugin's check of a
@@ -461,7 +461,7 @@ uv run --locked --no-sync python -m pytest tests -m "not postgresql"   # SQLite
 
 Releases are the maintainers' only: a maintainer pushes a tag `vX.Y.Z` (the version of
 `pyproject.toml`) on a commit of `main`;
-[`release.yml`](https://github.com/sattleme/checkout-pretix/blob/main/.github/workflows/release.yml)
+[`release.yml`](https://github.com/SwissBitcoinPay/checkout-pretix/blob/main/.github/workflows/release.yml)
 runs the CI again, checks the tag, builds the package from the lockfile, and publishes it to PyPI
 by trusted publishing, in the `pypi` environment, once a maintainer approves. The SDK goes first:
 PyPI must have the version of `sattleme-checkout` this plugin needs.
