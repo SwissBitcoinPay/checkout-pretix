@@ -2,11 +2,11 @@
 
     python3 scripts/pin_sdk.py <checkout-python clone> [<commit>]
 
-From a clone of https://github.com/sattleme/checkout-python, at <commit> (a hash, a tag or a branch
-of the clone; without one, the commit the clone is on, which must then be clean), and never from
-its working tree. The commit must be on a branch of the clone's `origin`, as last fetched: never
-one the clone alone has; the output names the clone and its origin. Copies the files the SDK's
-package is built from (pyproject.toml, README.md, LICENSE and every file of
+From a clone of https://github.com/SwissBitcoinPay/checkout-python, at <commit> (a hash, a tag or a
+branch of the clone; without one, the commit the clone is on, which must then be clean), and never
+from its working tree. The commit must be on a branch of the clone's `origin`, as last fetched:
+never one the clone alone has; the output names the clone and its origin. Copies the files the
+SDK's package is built from (pyproject.toml, README.md, LICENSE and every file of
 src/sattleme_checkout/), and the SDK's vectors of prices that the plugin's tests run
 (spec/vectors/fiat.json), byte for byte, into sdk/ (replacing what it held); writes sdk/PIN.json
 (the repository, the commit, the version, each file's SHA-256); then runs `uv lock`, since uv.lock
@@ -36,7 +36,7 @@ from typing import NoReturn
 
 ROOT = Path(__file__).resolve().parent.parent
 SDK = ROOT / "sdk"
-REPOSITORY = "https://github.com/sattleme/checkout-python"
+REPOSITORY = "https://github.com/SwissBitcoinPay/checkout-python"
 NAME = "sattleme-checkout"
 PACKAGE = "src/sattleme_checkout"
 TOP_FILES = ("LICENSE", "README.md", "pyproject.toml")

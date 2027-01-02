@@ -21,9 +21,9 @@ it. Do not test against real merchants' funds or keys.
   with another order's payment, makes a second payable invoice for an order, shows a payment page
   to someone without its link, leaks the integration key, or lets a customer make the server do
   more than the checks of their own payment.
-- A flaw of the SDK goes to [checkout-python](https://github.com/sattleme/checkout-python) (its
+- A flaw of the SDK goes to [checkout-python](https://github.com/SwissBitcoinPay/checkout-python) (its
   SECURITY.md); a rule of the protocol itself to
-  [checkout-spec](https://github.com/sattleme/checkout-spec/blob/main/SECURITY.md); a flaw of
+  [checkout-spec](https://github.com/SwissBitcoinPay/checkout-spec/blob/main/SECURITY.md); a flaw of
   pretix to [pretix](https://github.com/pretix/pretix/security).
 
 We will acknowledge your report, keep you informed, and credit you when the fix is published,

@@ -31,6 +31,9 @@ updates:
       # group to the newest release (one PR proposed pretix 2026.9.1 for all three). They are
       # updated by hand, with pretix's releases (README, "Development").
       - dependency-name: pretix
+      # Each pretix release pins its own qrcode: Dependabot cannot move it in the lockfile, and its
+      # run ends in an error.
+      - dependency-name: qrcode
     commit-message:
       prefix: build
 
