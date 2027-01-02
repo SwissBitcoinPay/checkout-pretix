@@ -80,19 +80,19 @@ pretix-2026-9 = ["pretix==2026.9.5"]
 pretix-2026-10 = ["pretix==2026.10.2"]
 dev = [
     # The build's reader of the catalogs (scripts/translations.py).
-    "babel==2.18.0",
-    "black==26.10.1",
+    "babel==2.19.0",
+    "black==26.12.0",
     "build==1.6.1",
     # The build backend of the SDK pinned in sdk/ (its pyproject.toml).
     "flit-core==4.2.0",
     "check-manifest==0.51",
     "flake8==7.5.0",
     "isort==9.0.2",
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     # flake8's plugin of pretix's coding standard: the names (PEP 8).
     "pep8-naming==0.15.1",
     # scripts/check_dist.py: the wheel's requirements, compared.
-    "packaging==26.3",
+    "packaging==26.4",
     "setuptools==84.2.1",
 ]
 
